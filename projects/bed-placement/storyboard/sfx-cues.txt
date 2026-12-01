@@ -1,0 +1,27 @@
+# 秒數 音效 [額外增益dB]
+0.05 whoosh
+1.92 pop
+2.10 pop
+2.28 pop
+4.64 pop
+5.94 sweep
+7.34 whoosh
+9.50 ding
+12.00 pop
+13.74 wind 2
+15.64 whoosh
+19.22 ding
+22.80 click 2
+24.76 pop
+25.60 whoosh
+28.10 ding
+31.24 thud 4
+32.34 whoosh
+35.48 pop
+37.40 pop
+38.78 pop
+40.80 ding
+43.88 sparkle
+48.68 whoosh
+51.26 pop
+51.62 ding
